@@ -52,6 +52,33 @@ Request an Enterprise License for commercial use at [Ultralytics Licensing](http
   <a href="https://discord.com/invite/ultralytics"><img src="https://github.com/ultralytics/assets/raw/main/social/logo-social-discord.png" width="2%" alt="Ultralytics Discord"></a>
 </div>
 
+## 👩‍💻 My Contributions
+
+This repository is a fork of the official [Ultralytics](https://github.com/ultralytics/ultralytics) project. My work in this repository focuses on learning, experimenting with, and extending the Ultralytics YOLO computer vision framework.
+
+### Current Focus
+
+* 🔍 Understanding YOLO architecture and computer vision pipelines
+* 🧪 Conducting reproducible model training and evaluation experiments
+* 📊 Analyzing model performance using precision, recall, mAP, and confusion matrices
+* ⚙️ Exploring model inference, optimization, and export workflows
+* 🧠 Studying failure cases and improving model performance
+* 📚 Documenting experiments, implementation decisions, and findings
+
+### My Work
+
+| Area            | Focus                                                |
+| --------------- | ---------------------------------------------------- |
+| Computer Vision | YOLO-based object detection and related vision tasks |
+| Model Training  | Dataset preparation and training experiments         |
+| Evaluation      | Precision, recall, mAP and error analysis            |
+| Optimization    | Inference performance and model export               |
+| Engineering     | Python, testing, Git, and reproducible workflows     |
+| Documentation   | Technical notes and experiment documentation         |
+
+> **Note:** Upstream Ultralytics functionality and contributions remain attributed to the original project and its contributors. This section documents my work and experimentation within this fork.
+
+
 ## 📄 Documentation
 
 See below for quickstart installation and usage examples. For comprehensive guidance on training, validation, prediction, and deployment, refer to our full [Ultralytics Docs](https://docs.ultralytics.com/).
